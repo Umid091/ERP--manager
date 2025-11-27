@@ -52,7 +52,7 @@ class Group:
         name = input("Yangilamoqchi bo'lgan student name>> ")
 
         for st in self.student:
-            if st.name == name:
+            if st.name==name:
 
                 new_name=input("new_name (Enter bosilsa o‘zgarmaydi): ")
                 new_phone=input("new_phone (Enter bosilsa o‘zgarmaydi): ")
